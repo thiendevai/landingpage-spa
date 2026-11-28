@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/ASUS-PRO/AppData/Local/Temp/claude/8477e82cd5036dd6/120b3710-cdb3-4eee-aa5d-b473cd317b07/scratchpad/serve.js",
+        "D:/Html/landingpage-spa",
+        "5500"
+      ],
+      "port": 5500
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Spa.Yue.Vn – Thiết kế website spa chuẩn SEO
+
+> Spa.Yue.Vn (https://spa.devthien.com) cung cấp source code và thiết kế website chuẩn SEO cho spa, thẩm mỹ viện, nail, salon, hộ kinh doanh và doanh nghiệp vừa và nhỏ tại Việt Nam. Source code 3.999.000đ trả một lần, tên miền từ 350.000đ/năm, server 0đ, 100.000đ hoặc 300.000đ mỗi tháng tùy gói. Cập nhật: tháng 11/2026.
+
+## Cách tính giá
+Tổng chi phí = Source code 3.999.000đ (một lần) + Tên miền (.com 350.000đ/năm hoặc .vn 650.000đ/năm) + Server theo tháng (tùy gói).
+Source code 3.999.000đ gồm: source code website, cài đặt, cấu hình, bàn giao toàn bộ source và hướng dẫn quản trị. Gói nào cũng cần tên miền; đã có tên miền thì dùng lại, chỉ cần trỏ DNS.
+
+## 3 gói
+- Gói 1 – Khởi Nghiệp: server 0đ/tháng trên Vercel, Supabase, Cloudflare R2. Tổng năm đầu từ 4.349.000đ (kèm .com) hoặc 4.649.000đ (kèm .vn). Phù hợp hộ kinh doanh, spa mới mở.
+- Gói 2 – Doanh Nghiệp (phổ biến nhất): server 100.000đ/tháng trên VPS riêng. Tổng năm đầu từ 5.549.000đ (kèm .com) hoặc 5.849.000đ (kèm .vn). Phù hợp doanh nghiệp vừa và nhỏ, chuỗi 2–3 chi nhánh.
+- Gói 3 – Cloud Server: server 300.000đ/tháng trên cloud server. Tổng năm đầu từ 7.949.000đ (kèm .com) hoặc 8.249.000đ (kèm .vn). Phù hợp chuỗi spa nhiều chi nhánh, lưu lượng cao.
+
+Từ năm thứ 2 (không còn phí source code): kèm .com là 350.000đ / 1.550.000đ / 3.950.000đ mỗi năm; kèm .vn là 650.000đ / 1.850.000đ / 4.250.000đ mỗi năm (Gói 1 / 2 / 3).
+
+## Demo
+Cả 3 gói dùng cùng một source code, giao diện và tính năng như bản demo https://spa.yue.vn, chỉ khác hạ tầng server.
+
+## Liên hệ
+- Zalo / Điện thoại: 0383777823 (https://zalo.me/0383777823)
+- Email: thiendevai@gmail.com
+
+## Trang
+- [Trang chủ](https://spa.devthien.com/)
+- [Bảng giá 3 gói](https://spa.devthien.com/#bang-gia)
+- [Chi phí năm đầu và từ năm thứ 2](https://spa.devthien.com/#chi-phi)
+- [So sánh 3 gói](https://spa.devthien.com/#so-sanh)
+- [Câu hỏi thường gặp](https://spa.devthien.com/#faq)
+- [Bản demo](https://spa.yue.vn)
