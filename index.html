@@ -390,6 +390,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 16px)}
 .s-head h2{font-size:clamp(1.75rem,5.2vw,2.441rem);margin-bottom:14px;text-wrap:balance}
 .lede{font-size:1.125rem;max-width:62ch}
 .ledger{display:grid}
+/* Chống tràn ngang: item của grid mặc định không co nhỏ hơn nội dung (min-width:auto),
+   nên bảng/giá không xuống dòng sẽ đẩy cả cột vượt màn hình. */
+.hero-grid>*,.ledger>*,.cost-layout>*,.cost-tables>*,.domains>*,.plans>*,.reasons>*,.footer-grid>*,.contact>*{min-width:0}
 
 /* ---------- 7. Định nghĩa ---------- */
 .definition{max-width:62ch;padding-left:20px;border-left:3px solid var(--secondary);font-size:1.25rem;line-height:1.75;color:var(--dark)}
@@ -470,7 +473,7 @@ caption{caption-side:top;padding:14px 14px 10px;text-align:left;font-weight:600;
 th,td{padding:11px 12px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
 thead th{background:var(--dark);color:var(--white);font-weight:600;border-top:0}
 tbody th{font-weight:600;color:var(--dark)}
-td.num{white-space:nowrap;font:700 1rem/1.4 var(--font-head);color:var(--dark)}
+td.num{font:700 1rem/1.4 var(--font-head);color:var(--dark)}
 .scroll-hint{margin:0 2px 8px;font-size:.8125rem;color:var(--muted)}
 .cost-layout{display:grid;gap:32px}
 .cost-tables{display:grid;gap:28px}
@@ -565,7 +568,7 @@ td.num{white-space:nowrap;font:700 1rem/1.4 var(--font-head);color:var(--dark)}
   .plan-actions{grid-template-columns:1fr 1fr}
   th,td{padding:13px 16px}
   caption{padding:16px 16px 12px}
-  td.num{font-size:1.125rem}
+  td.num{font-size:1.125rem;white-space:nowrap}
   .domains{grid-template-columns:1fr 1fr}
   .reasons{grid-template-columns:1fr 1fr;gap:36px 40px}
   .contact{padding:56px 48px}
@@ -997,9 +1000,9 @@ td.num{white-space:nowrap;font:700 1rem/1.4 var(--font-head);color:var(--dark)}
                 <tr><th scope="col">Gói</th><th scope="col">Kèm .com</th><th scope="col">Kèm .vn</th></tr>
               </thead>
               <tbody>
-                <tr><th scope="row">Gói 1 – Khởi Nghiệp</th><td class="num">350.000đ/năm</td><td class="num">650.000đ/năm</td></tr>
-                <tr><th scope="row">Gói 2 – Doanh Nghiệp</th><td class="num">1.550.000đ/năm</td><td class="num">1.850.000đ/năm</td></tr>
-                <tr><th scope="row">Gói 3 – Cloud Server</th><td class="num">3.950.000đ/năm</td><td class="num">4.250.000đ/năm</td></tr>
+                <tr><th scope="row">Gói 1 – Khởi Nghiệp</th><td class="num">350.000đ<wbr>/năm</td><td class="num">650.000đ<wbr>/năm</td></tr>
+                <tr><th scope="row">Gói 2 – Doanh Nghiệp</th><td class="num">1.550.000đ<wbr>/năm</td><td class="num">1.850.000đ<wbr>/năm</td></tr>
+                <tr><th scope="row">Gói 3 – Cloud Server</th><td class="num">3.950.000đ<wbr>/năm</td><td class="num">4.250.000đ<wbr>/năm</td></tr>
               </tbody>
             </table>
           </div>
@@ -1048,7 +1051,7 @@ td.num{white-space:nowrap;font:700 1rem/1.4 var(--font-head);color:var(--dark)}
         </thead>
         <tbody>
           <tr><th scope="row">Source code</th><td>3.999.000đ (một lần)</td><td class="hl-col">3.999.000đ (một lần)</td><td>3.999.000đ (một lần)</td></tr>
-          <tr><th scope="row">Tên miền</th><td>.com 350.000đ/năm hoặc .vn 650.000đ/năm</td><td class="hl-col">.com 350.000đ/năm hoặc .vn 650.000đ/năm</td><td>.com 350.000đ/năm hoặc .vn 650.000đ/năm</td></tr>
+          <tr><th scope="row">Tên miền</th><td>.com 350.000đ/năm hoặc .vn 650.000đ<wbr>/năm</td><td class="hl-col">.com 350.000đ/năm hoặc .vn 650.000đ<wbr>/năm</td><td>.com 350.000đ/năm hoặc .vn 650.000đ<wbr>/năm</td></tr>
           <tr><th scope="row">Phí server/tháng</th><td><strong>0đ</strong></td><td class="hl-col"><strong>100.000đ</strong></td><td><strong>300.000đ</strong></td></tr>
           <tr><th scope="row">Tổng năm đầu (kèm .com)</th><td>4.349.000đ</td><td class="hl-col">5.549.000đ</td><td>7.949.000đ</td></tr>
           <tr><th scope="row">Hạ tầng</th><td>Vercel + Supabase + Cloudflare R2</td><td class="hl-col">VPS riêng chuẩn doanh nghiệp</td><td>Cloud server mở rộng linh hoạt</td></tr>
